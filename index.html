@@ -208,6 +208,40 @@ h2::before{content:"";display:inline-block;width:9px;height:26px;border-radius:4
 .lineitem .ic.locbtn:disabled{opacity:.55;cursor:wait;transform:none}
 .locbtn.locating svg{animation:locPulse 1s ease-in-out infinite}
 @keyframes locPulse{50%{transform:scale(1.18)}}
+header .wrap{width:min(1340px,calc(100% - 24px))!important}
+header .brand{flex:0 0 auto!important}
+header nav{gap:clamp(7px,1vw,13px)!important;overflow:visible!important}
+header nav a{font-size:clamp(12.5px,1.15vw,14.5px)!important}
+.sim .meta{font-size:clamp(10.5px,3vw,12.5px)!important;letter-spacing:-.01em}
+@media(max-width:760px){
+ header .wrap{width:calc(100% - 14px)!important;gap:6px!important}
+ header .brand img{max-width:88px!important;height:auto!important}
+ header .brand b{font-size:clamp(13px,3.9vw,15.5px)!important}
+ header .brand small{display:none!important}
+ header .cartbtn{font-size:13px!important;padding:8px 10px!important;min-height:40px}
+}
+@media(max-width:380px){
+ header .brand img{max-width:76px!important}
+ header .brand b{font-size:12.5px!important}
+ header .cartbtn{font-size:12px!important;padding:7px 8px!important}
+}
+@media(max-width:760px){
+ header .brand{flex:1 1 auto!important;min-width:0!important;gap:6px!important}
+ header .brand img{max-width:72px!important;flex:0 0 auto}
+ header .brand>span{min-width:0}
+ header .brand b{font-size:13.5px!important}
+ header .cartbtn{flex:0 0 auto!important;font-size:12.5px!important;padding:8px 9px!important;gap:4px!important}
+}
+@media(max-width:360px){
+ header .brand img{max-width:62px!important}
+ header .brand b{font-size:12px!important}
+ header .cartbtn{font-size:11.5px!important;padding:7px 7px!important}
+}
+@media(max-width:760px){
+ header .brand img{max-width:60px!important}
+ header .brand b{font-size:12.5px!important;letter-spacing:-.01em}
+ header .cartbtn{font-size:12px!important;padding:8px 8px!important}
+}
 @media(prefers-reduced-motion:reduce){.locbtn,.locbtn::after{transition:none}.locbtn.locating svg{animation:none}}
 .loc-status{border:1.5px dashed #8fc7ea;background:#f0f8fe;color:var(--navy);border-radius:12px;padding:11px 14px;font-size:14px;font-weight:600}
 .loc-status.err{border-color:#f2d492;background:#fff8e8;color:#7a5a00}
@@ -15880,6 +15914,189 @@ main .ctabanner .cta-qrbig{grid-column:3;grid-row:1}
 }
 @media(max-width:400px){
  main .ctabanner{grid-template-columns:minmax(0,1fr) 112px}
+}
+</style>
+<style id="toi-uu-thanh-mai-20261229">
+/* Tối ưu cuối Thanh Mai (29/12/2026) theo chuẩn Nhớ/Kim Thu/Nhàn:
+   khóa chữ không tràn khung mọi bề rộng, menu + sổ xuống một dòng,
+   nền menu trong mờ, giỏ kéo di chuyển + kéo giãn được, nút chân
+   trang ngay ngắn, bỏ khoảng trắng thừa, chữ vinaphone/VinaPhone
+   trên thẻ SIM to rõ chỉnh chu. Chỉ lớp trình bày, không đổi nội
+   dung, giá, số hay số điện thoại. */
+html,body{overflow-x:clip!important;max-width:100%}
+*,*::before,*::after{box-sizing:border-box}
+img,svg,video{max-width:100%}
+main section{padding-top:clamp(18px,3.2vw,34px)!important;padding-bottom:clamp(18px,3.2vw,34px)!important}
+.wrap{width:min(1180px,calc(100% - 24px))!important;margin-inline:auto}
+h1,h2,h3,.sec-title,.lead,.lead-in{overflow-wrap:break-word;text-wrap:balance;min-width:0}
+/* Menu trên cùng: một dòng, nền trong mờ */
+header{background:rgba(255,255,255,.86)!important;-webkit-backdrop-filter:blur(14px) saturate(1.5);backdrop-filter:blur(14px) saturate(1.5)}
+header .hbar{display:flex;align-items:center;gap:clamp(8px,1.6vw,18px);flex-wrap:nowrap;min-width:0}
+header .brand{min-width:0;flex:0 1 auto}
+header .brand b,header .brand small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header nav{display:flex;flex-wrap:nowrap;align-items:center;gap:clamp(8px,1.4vw,16px);min-width:0;margin-left:auto;overflow:hidden}
+header nav a{white-space:nowrap;flex:0 0 auto;font-size:clamp(12.5px,1.35vw,15px)}
+header .cartbtn{white-space:nowrap;flex:0 0 auto;min-height:42px;display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.tabs{background:rgba(255,255,255,.82)!important;-webkit-backdrop-filter:blur(14px) saturate(1.5);backdrop-filter:blur(14px) saturate(1.5)}
+.tabs .tab{min-width:0}
+.tabs .tab span:last-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+/* Sổ xuống + thanh tìm: luôn một hàng, chữ co trong khung */
+select{height:44px!important;min-height:44px;max-width:100%;min-width:0!important;white-space:nowrap!important;text-overflow:ellipsis;overflow:hidden;font-size:clamp(13px,3.6vw,15px)!important;line-height:1.2;padding-right:30px!important}
+.searchbar,.sort-row{display:flex!important;flex-wrap:nowrap!important;align-items:center;gap:8px;min-width:0}
+.searchbar input{flex:1 1 auto;min-width:0!important;height:44px}
+.searchbar select{flex:0 1 132px}
+.searchbar button,.sort-row .lab{flex:0 0 auto;white-space:nowrap;height:44px;display:inline-flex;align-items:center}
+.sort-row select{flex:1 1 auto}
+.filters{min-width:0}
+.filters button{white-space:nowrap;min-height:40px}
+/* Thẻ SIM: chữ vinaphone to rõ, VinaPhone + gói một dòng ngay ngắn */
+.simgrid,.shopgrid,.wifigrid{grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr))}
+.sim{min-width:0;overflow:hidden}
+.sim .top{height:60px!important;padding:7px 10px 22px!important;display:grid!important;place-items:center!important;align-content:start!important}
+.sim .top img{width:min(54%,168px)!important;height:auto!important;max-height:23px!important;object-fit:contain!important;filter:brightness(0) invert(1)}
+.sim .packband{top:37px!important;padding:0 6px!important;background:transparent!important}
+.sim .packband b{font-size:13px!important;letter-spacing:.02em;white-space:nowrap!important;line-height:1.25}
+.sim .num{white-space:nowrap!important;overflow:hidden;text-overflow:ellipsis;font-size:clamp(16px,4.6vw,22px)!important;line-height:1.25}
+.sim .meta{white-space:nowrap!important;overflow:hidden;text-overflow:ellipsis;font-size:clamp(11.5px,3.2vw,13.5px)!important}
+.sim .detailbtn,.sim .buy{white-space:nowrap!important;display:inline-flex!important;align-items:center;justify-content:center;min-height:42px;max-width:100%}
+.vapp-slot .simgrid,.vapp-slot .shopgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+.vapp-slot .sim .top{height:58px!important;padding:7px 10px 21px!important}
+.vapp-slot .sim .top img{width:min(56%,168px)!important;height:auto!important;max-height:22px!important}
+.vapp-slot .sim .packband{top:36px!important;background:transparent!important}
+.vapp-slot .sim .packband b{font-size:12.5px!important;white-space:nowrap!important}
+@media(max-width:760px){
+ .simgrid,.shopgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+ .sim .top{height:56px!important;padding:6px 6px 20px!important}
+ .sim .top img{width:62%!important;max-height:21px!important}
+ .sim .packband{top:34px!important}
+ .sim .packband b{font-size:12px!important}
+ header nav{display:none!important}
+ header .brand b{font-size:clamp(14px,4.2vw,17px)!important}
+}
+@media(max-width:380px){
+ .sim .top img{width:68%!important}
+ .sim .packband b{font-size:11px!important}
+ .searchbar select{flex-basis:104px}
+}
+/* Nút bấm ngay ngắn, không biến dạng */
+main .btn,.drawer .btn,.zfloat{white-space:nowrap!important;display:inline-flex!important;align-items:center;justify-content:center;gap:6px;min-height:44px;max-width:100%}
+.foot-row{display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding-inline:12px!important}
+.foot-copy{max-width:100%;overflow-wrap:break-word;text-wrap:balance}
+.foot-links{display:flex!important;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;max-width:100%}
+.foot-links a,.foot-links button{display:inline-flex!important;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:9px 16px!important;white-space:nowrap;line-height:1.2}
+.foot-login-row{display:inline-flex!important;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;max-width:100%}
+.foot-login{display:inline-flex!important;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:9px 18px!important;white-space:nowrap}
+.demo-intro-note{white-space:nowrap}
+.float{bottom:calc(14px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))!important}
+.zfloat{padding-inline:18px!important}
+/* Giỏ hàng: kéo tiêu đề để di chuyển, kéo góc để bung giãn */
+#cartDrawer .sheet{position:relative;max-width:calc(100vw - 16px);max-height:calc(100dvh - 24px);display:flex;flex-direction:column;overflow:hidden}
+#cartDrawer .sheet-h{flex:0 0 auto;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
+#cartDrawer .sheet-h b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+#cartDrawer .sheet-b{flex:1 1 auto;min-height:0;overflow:auto}
+#cartDrawer .sheet-f{flex:0 0 auto}
+#cartDrawer .cart-resize{position:absolute;right:2px;bottom:2px;width:30px;height:30px;border:0;background:transparent;cursor:nwse-resize;touch-action:none;z-index:5;padding:0}
+#cartDrawer .cart-resize::after{content:"";position:absolute;right:6px;bottom:6px;width:14px;height:14px;border-right:3px solid #7cc3ee;border-bottom:3px solid #7cc3ee;border-bottom-right-radius:6px}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+</style>
+<script>
+(function(){
+"use strict";
+function fitOneLine(){
+  var els=document.querySelectorAll(".sim .num,.sim .meta,.sim .packband b,header .brand b");
+  for(var i=0;i<els.length;i++){
+    var el=els[i];
+    el.style.removeProperty("font-size");
+    var size=parseFloat(window.getComputedStyle(el).fontSize)||14;
+    var guard=0;
+    while(el.scrollWidth>el.clientWidth+1&&size>10&&guard<14){
+      size-=0.5;guard++;
+      el.style.setProperty("font-size",size+"px","important");
+    }
+  }
+}
+var fitTimer=0;
+function scheduleFit(){
+  window.clearTimeout(fitTimer);
+  fitTimer=window.setTimeout(fitOneLine,120);
+}
+function setupCart(){
+  var drawer=document.getElementById("cartDrawer");
+  if(!drawer)return;
+  var sheet=drawer.querySelector(".sheet");
+  var head=drawer.querySelector(".sheet-h");
+  if(!sheet||!head||sheet.querySelector(".cart-resize"))return;
+  var handle=document.createElement("button");
+  handle.type="button";
+  handle.className="cart-resize";
+  handle.setAttribute("aria-label","Kéo để giãn khung giỏ hàng");
+  sheet.appendChild(handle);
+  function clamp(v,lo,hi){return Math.max(lo,Math.min(hi,v))}
+  head.addEventListener("pointerdown",function(e){
+    if(e.target.closest("button,a"))return;
+    var r=drawer.getBoundingClientRect();
+    var sx=e.clientX,sy=e.clientY,ox=r.left,oy=r.top;
+    drawer.style.left=ox+"px";drawer.style.top=oy+"px";
+    drawer.style.right="auto";drawer.style.bottom="auto";
+    drawer.style.width=r.width+"px";
+    head.setPointerCapture(e.pointerId);
+    function move(ev){
+      drawer.style.left=clamp(ox+ev.clientX-sx,4,window.innerWidth-r.width-4)+"px";
+      drawer.style.top=clamp(oy+ev.clientY-sy,4,window.innerHeight-60)+"px";
+    }
+    function up(){
+      head.removeEventListener("pointermove",move);
+      head.removeEventListener("pointerup",up);
+      head.removeEventListener("pointercancel",up);
+    }
+    head.addEventListener("pointermove",move);
+    head.addEventListener("pointerup",up);
+    head.addEventListener("pointercancel",up);
+  });
+  handle.addEventListener("pointerdown",function(e){
+    e.preventDefault();e.stopPropagation();
+    var r=sheet.getBoundingClientRect();
+    var sx=e.clientX,sy=e.clientY,ow=r.width,oh=r.height;
+    handle.setPointerCapture(e.pointerId);
+    function move(ev){
+      var w=clamp(ow+ev.clientX-sx,260,window.innerWidth-16);
+      var h=clamp(oh+ev.clientY-sy,220,window.innerHeight-24);
+      drawer.style.width=w+"px";
+      sheet.style.width=w+"px";
+      sheet.style.height=h+"px";
+      sheet.style.maxHeight=h+"px";
+    }
+    function up(){
+      handle.removeEventListener("pointermove",move);
+      handle.removeEventListener("pointerup",up);
+      handle.removeEventListener("pointercancel",up);
+    }
+    handle.addEventListener("pointermove",move);
+    handle.addEventListener("pointerup",up);
+    handle.addEventListener("pointercancel",up);
+  });
+}
+function init(){setupCart();scheduleFit();window.setTimeout(fitOneLine,700)}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);
+else init();
+window.addEventListener("resize",scheduleFit,{passive:true});
+window.addEventListener("orientationchange",scheduleFit,{passive:true});
+})();
+</script>
+<style id="thanh-mai-header-vua-man">
+@media(max-width:760px){
+ header .wrap{width:calc(100% - 14px)!important;gap:6px!important}
+ header .brand{flex:1 1 auto!important;min-width:0!important;gap:6px!important}
+ header .brand img{max-width:60px!important;flex:0 0 auto}
+ header .brand>span{min-width:0}
+ header .brand b{font-size:12.5px!important;letter-spacing:-.01em;white-space:nowrap}
+ header .brand small{display:none!important}
+ header .cartbtn{flex:0 0 auto!important;font-size:12px!important;padding:8px!important;gap:4px!important;min-height:40px}
+}
+@media(max-width:360px){
+ header .brand img{max-width:52px!important}
+ header .brand b{font-size:11.5px!important}
+ header .cartbtn{font-size:11px!important;padding:7px 6px!important}
 }
 </style>
 </body>
